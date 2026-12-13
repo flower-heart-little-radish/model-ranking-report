@@ -10,6 +10,8 @@
 
 可以在请求里限定地区、预算、工具、日期、来源权重和维度。默认五维总分 500，成本另列。报告把榜单、复现实测、评论和缺测分开说明。
 
+默认覆盖 10 家、13 款。GPT、Claude、Gemini 各取当前最强与次强两条通用产品线，MiniMax、混元、DeepSeek、Kimi、GLM、Qwen 和 Grok 各取最新旗舰一款。具体版本按报告日期核实。
+
 ## HTML 渲染
 
 需要 Python 3.9 或更新版本。渲染器用标准库，读取 UTF‑8 JSON、自动计算中文列名次和总分、嵌入样式，不访问网络。输入格式见 [报告数据与交付](model-ranking-report/references/report-format.md)。
